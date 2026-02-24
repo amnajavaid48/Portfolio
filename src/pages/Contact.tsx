@@ -99,7 +99,7 @@ const Contact = () => {
           <div>
             <label className="text-sm text-gray-400">Your Message</label>
             <textarea
-              rows="5"
+              rows={5}
               placeholder="Write your message..."
               className="w-full mt-2 p-3 rounded-lg bg-black/40 border border-yellow-500/20 
               focus:outline-none focus:border-yellow-500 transition"

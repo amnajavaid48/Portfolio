@@ -15,9 +15,7 @@ const ParticlesBg = () => {
 
   const options = {
     background: {
-      color: {
-        value: "#000000", // Dark background jo image mein hai
-      },
+      color: { value: "#000000" },
     },
     fpsLimit: 120,
     interactivity: {
@@ -25,7 +23,7 @@ const ParticlesBg = () => {
         onClick: { enable: true, mode: "push" },
         onHover: {
           enable: true,
-          // mode: "grab", // Mouse le jane par lines connect hongi
+          mode: "grab",
         },
       },
       modes: {
@@ -36,33 +34,34 @@ const ParticlesBg = () => {
       },
     },
     particles: {
-      color: { value: "#ffffff" }, // White dots
+      color: { value: "#ffffff" },
       links: {
-        color: "#ffffff", // White lines
-        distance: 200, // Lines kitni door tak connect hon
-        enable: true, // YE ZAROORI HAI: Isse lines nazar aayengi
-        opacity: 0.2, // Lines ko halka rakhne ke liye
+        color: "#ffffff",
+        distance: 200,
+        enable: true,
+        opacity: 0.2,
         width: 1,
       },
       move: {
         enable: true,
-        speed: 1, // Slow and smooth movement
+        speed: 1,
         direction: "none",
         outModes: { default: "out" },
       },
       number: {
         density: { enable: true, area: 800 },
-        value: 200, // Dots ki tadad
+        value: 200,
       },
       opacity: {
-        value: 0.4, // Dots ko halka rakhne ke liye
+        value: 0.4,
       },
       shape: { type: "circle" },
       size: { value: { min: 1, max: 2 } },
     },
     detectRetina: true,
     fullScreen: { enable: false, zIndex: -1 },
-  };
+  } as const;
+
   return init ? <Particles id="tsparticles" options={options} /> : null;
 };
 
