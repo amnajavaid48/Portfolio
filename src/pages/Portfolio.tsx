@@ -9,24 +9,24 @@ const projects = [
     video: "/public/everbloom.mp4",
     github: "#",
   },
-  {
-    title: "Hotel Booking System",
-    description:
-      "A web-based hotel booking management system with authentication and booking functionality.",
-    tech: ["React", "PHP", "MySQL"],
-    image: "/projects/hotel.png",
-    live: "#",
-    github: "#",
-  },
-  {
-    title: "Personal Portfolio",
-    description:
-      "A modern responsive developer portfolio built using React and Tailwind CSS.",
-    tech: ["React", "Tailwind"],
-    image: "/projects/portfolio.png",
-    live: "#",
-    github: "#",
-  },
+  // {
+  //   title: "Hotel Booking System",
+  //   description:
+  //     "A web-based hotel booking management system with authentication and booking functionality.",
+  //   tech: ["React", "PHP", "MySQL"],
+  //   image: "/projects/hotel.png",
+  //   live: "#",
+  //   github: "#",
+  // },
+  // {
+  //   title: "Personal Portfolio",
+  //   description:
+  //     "A modern responsive developer portfolio built using React and Tailwind CSS.",
+  //   tech: ["React", "Tailwind"],
+  //   image: "/projects/portfolio.png",
+  //   live: "#",
+  //   github: "#",
+  // },
 ];
 
 const Portfolio = () => {
