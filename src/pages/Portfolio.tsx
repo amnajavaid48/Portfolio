@@ -7,26 +7,23 @@ const projects = [
       "A secure and scalable admin dashboard built with Supabase authentication and real-time database integration. Implements role-based access control, dynamic data management, analytics overview and protected routes with session handling.",
     tech: ["React", "Tailwind CSS", "Supabase"],
     video: "/public/everbloom.mp4",
+  },
+  {
+    title: "Car Configurator Website",
+    description:
+      "An interactive car customization website developed during my early learning phase in web development. This project was built using HTML, CSS, and JavaScript, allowing users to explore and customize car options such as colors, features, and accessories with dynamic price updates. It demonstrates my understanding of core frontend concepts, DOM manipulation, and responsive design.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    video: "/Car.mp4",
+  },
+  {
+    title: "Personal Portfolio",
+    description:
+      "A modern responsive developer portfolio built using React and Tailwind CSS.",
+    tech: ["React", "Tailwind"],
+    image: "/projects/portfolio.png",
+    live: "#",
     github: "#",
   },
-  // {
-  //   title: "Hotel Booking System",
-  //   description:
-  //     "A web-based hotel booking management system with authentication and booking functionality.",
-  //   tech: ["React", "PHP", "MySQL"],
-  //   image: "/projects/hotel.png",
-  //   live: "#",
-  //   github: "#",
-  // },
-  // {
-  //   title: "Personal Portfolio",
-  //   description:
-  //     "A modern responsive developer portfolio built using React and Tailwind CSS.",
-  //   tech: ["React", "Tailwind"],
-  //   image: "/projects/portfolio.png",
-  //   live: "#",
-  //   github: "#",
-  // },
 ];
 
 const Portfolio = () => {
