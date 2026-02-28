@@ -1,12 +1,23 @@
 import { ExternalLink, Github } from "lucide-react";
 
-const projects = [
+//  Define proper TypeScript interface
+interface Project {
+  title: string;
+  description: string;
+  tech: string[];
+  video?: string;
+  image?: string;
+  live?: string;
+  github?: string;
+}
+
+const projects: Project[] = [
   {
     title: "Everbloom Admin Panel",
     description:
       "A secure and scalable admin dashboard built with Supabase authentication and real-time database integration. Implements role-based access control, dynamic data management, analytics overview and protected routes with session handling.",
     tech: ["React", "Tailwind CSS", "Supabase"],
-    video: "/public/everbloom.mp4",
+    video: "/everbloom.mp4",
   },
   {
     title: "Car Configurator Website",
@@ -14,15 +25,6 @@ const projects = [
       "An interactive car customization website developed during my early learning phase in web development. This project was built using HTML, CSS, and JavaScript, allowing users to explore and customize car options such as colors, features, and accessories with dynamic price updates. It demonstrates my understanding of core frontend concepts, DOM manipulation, and responsive design.",
     tech: ["HTML", "CSS", "JavaScript"],
     video: "/Car.mp4",
-  },
-  {
-    title: "Personal Portfolio",
-    description:
-      "A modern responsive developer portfolio built using React and Tailwind CSS.",
-    tech: ["React", "Tailwind"],
-    image: "/projects/portfolio.png",
-    live: "#",
-    github: "#",
   },
 ];
 
@@ -62,15 +64,15 @@ const Portfolio = () => {
                     <video
                       src={project.video}
                       controls
-                      className="w-full h-full  rounded-lg"
+                      className="w-full h-full rounded-lg"
                     />
-                  ) : (
+                  ) : project.image ? (
                     <img
                       src={project.image}
                       alt={project.title}
                       className="w-full h-full object-cover grayscale hover:grayscale-0 hover:scale-105 transition-all duration-500"
                     />
-                  )}
+                  ) : null}
                 </div>
               </div>
 
